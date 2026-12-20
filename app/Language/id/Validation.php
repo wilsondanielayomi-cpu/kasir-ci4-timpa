@@ -1,0 +1,36 @@
+<?php
+
+// Terjemahan pesan validasi (Bahasa Indonesia).
+// Pesan yang tidak ada di sini otomatis memakai bahasa Inggris bawaan CI4.
+return [
+    'alpha'                 => '{field} hanya boleh berisi huruf.',
+    'alpha_numeric'         => '{field} hanya boleh berisi huruf dan angka.',
+    'alpha_numeric_punct'   => '{field} hanya boleh berisi huruf, angka, spasi, dan tanda baca umum.',
+    'alpha_numeric_space'   => '{field} hanya boleh berisi huruf, angka, dan spasi.',
+    'alpha_dash'            => '{field} hanya boleh berisi huruf, angka, strip, dan garis bawah.',
+    'decimal'               => '{field} harus berupa angka desimal.',
+    'differs'               => '{field} harus berbeda dengan {param}.',
+    'exact_length'          => '{field} harus tepat {param} karakter.',
+    'greater_than'          => '{field} harus lebih besar dari {param}.',
+    'greater_than_equal_to' => '{field} harus lebih besar atau sama dengan {param}.',
+    'in_list'               => '{field} harus salah satu dari: {param}.',
+    'integer'               => '{field} harus berupa bilangan bulat.',
+    'is_natural'            => '{field} hanya boleh berisi angka.',
+    'is_natural_no_zero'    => '{field} harus berupa angka lebih dari 0.',
+    'is_unique'             => '{field} sudah dipakai, gunakan yang lain.',
+    'less_than'             => '{field} harus lebih kecil dari {param}.',
+    'less_than_equal_to'    => '{field} harus lebih kecil atau sama dengan {param}.',
+    'matches'               => '{field} tidak sama dengan {param}.',
+    'max_length'            => '{field} maksimal {param} karakter.',
+    'min_length'            => '{field} minimal {param} karakter.',
+    'numeric'               => '{field} harus berupa angka.',
+    'permit_empty'          => '{field} boleh kosong.',
+    'required'              => '{field} wajib diisi.',
+    'valid_email'           => '{field} harus berisi alamat email yang valid.',
+    'valid_url'             => '{field} harus berisi URL yang valid.',
+    'uploaded'              => '{field} bukan file hasil unggahan yang valid.',
+    'max_size'              => 'Ukuran {field} terlalu besar.',
+    'is_image'              => '{field} harus berupa gambar.',
+    'mime_in'               => 'Tipe file {field} tidak diizinkan.',
+    'ext_in'                => 'Ekstensi file {field} tidak diizinkan.',
+];
